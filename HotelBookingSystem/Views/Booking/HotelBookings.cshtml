@@ -1,0 +1,571 @@
+﻿@model List<HotelBookingSystem.Models.Dtos.BookingResponseDto>
+
+@{
+    ViewData["Title"] = "Hotel Bookings";
+
+    int totalBookings = Model?.Count ?? 0;
+
+    int pending = Model?.Count(b => b.Status.ToString() == "Pending") ?? 0;
+    int confirmed = Model?.Count(b => b.Status.ToString() == "Confirmed") ?? 0;
+    int cancelled = Model?.Count(b => b.Status.ToString() == "Cancelled") ?? 0;
+
+    decimal revenue = Model?
+        .Where(b => b.IsPaid)
+        .Sum(b => b.TotalAmount) ?? 0;
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .dashboard-container {
+        max-width: 1250px;
+        margin: 40px auto;
+        padding: 0 18px;
+    }
+
+    /* HEADER */
+
+    .page-title {
+        color: var(--dark);
+        font-weight: 800;
+        font-size: 30px;
+        margin-bottom: 5px;
+    }
+
+    .page-subtitle {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 0;
+    }
+
+    .back-btn {
+        border-radius: 8px;
+        padding: 10px 18px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    /* SUMMARY CARDS */
+
+    .summary-card {
+        background: #fff;
+        padding: 24px;
+        border-radius: 14px;
+        box-shadow: 0 4px 18px rgba(0,0,0,.05);
+        height: 100%;
+        border: 1px solid #eee;
+        transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+        .summary-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0,0,0,.09);
+        }
+
+        .summary-card p {
+            color: #777;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .summary-card h3 {
+            color: var(--dark);
+            font-size: 29px;
+            font-weight: 800;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+    .summary-icon {
+        width: 43px;
+        height: 43px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .icon-blue {
+        background: #e7efff;
+        color: #3465c5;
+    }
+
+    .icon-yellow {
+        background: #fff3cd;
+        color: #b8860b;
+    }
+
+    .icon-green {
+        background: #d1e7dd;
+        color: #198754;
+    }
+
+    .icon-red {
+        background: #f8d7da;
+        color: #dc3545;
+    }
+
+    /* REVENUE */
+
+    .revenue-card {
+        background: var(--dark);
+        color: white;
+        padding: 25px 30px;
+        border-radius: 14px;
+        margin-top: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+        .revenue-card p {
+            color: #d0d5df;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .revenue-card h3 {
+            color: #fff;
+            font-size: 30px;
+            font-weight: 800;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+    .revenue-icon {
+        font-size: 38px;
+        color: var(--gold);
+    }
+
+    /* TABLE */
+
+    .booking-table-card {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 18px rgba(0,0,0,.05);
+        border: 1px solid #eee;
+        margin-top: 25px;
+    }
+
+    .table-heading {
+        color: var(--dark);
+        font-weight: 750;
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    .table-responsive {
+        border-radius: 8px;
+    }
+
+    .table {
+        margin-bottom: 0;
+        min-width: 1100px;
+    }
+
+        .table th {
+            background: #f8f7f5;
+            color: var(--dark);
+            font-size: 13px;
+            font-weight: 700;
+            padding: 15px 13px;
+            white-space: nowrap;
+            border-bottom: 1px solid #eee;
+        }
+
+        .table td {
+            padding: 15px 13px;
+            vertical-align: middle;
+            font-size: 13px;
+            color: #555;
+            white-space: nowrap;
+        }
+
+        .table tbody tr:hover {
+            background: #faf9f6;
+        }
+
+    .booking-id {
+        color: var(--dark);
+        font-weight: 750;
+    }
+
+    .amount {
+        color: var(--dark);
+        font-weight: 700;
+    }
+
+    /* STATUS BADGES */
+
+    .status {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 750;
+    }
+
+    .Pending {
+        background: #fff3cd;
+        color: #856404;
+    }
+
+    .Confirmed {
+        background: #d1e7dd;
+        color: #198754;
+    }
+
+    .Cancelled {
+        background: #f8d7da;
+        color: #dc3545;
+    }
+
+    .Completed {
+        background: #cfe2ff;
+        color: #084298;
+    }
+
+    .payment-status {
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .paid {
+        color: #198754;
+    }
+
+    .unpaid {
+        color: #dc3545;
+    }
+
+    /* EMPTY STATE */
+
+    .empty-state {
+        text-align: center;
+        padding: 65px 20px;
+    }
+
+    .empty-icon {
+        font-size: 48px;
+        color: #c5c5c5;
+        margin-bottom: 15px;
+    }
+
+    .empty-state h4 {
+        color: var(--dark);
+        font-weight: 750;
+        margin-bottom: 10px;
+    }
+
+    .empty-state p {
+        color: #888;
+        font-size: 14px;
+    }
+
+    /* RESPONSIVE */
+
+    @@media (max-width: 768px) {
+
+        .dashboard-container {
+            margin: 25px auto;
+            padding: 0 13px;
+        }
+
+        .page-title {
+            font-size: 24px;
+        }
+
+        .header-section {
+            align-items: flex-start !important;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .back-btn {
+            width: 100%;
+        }
+
+        .summary-card {
+            padding: 19px;
+        }
+
+            .summary-card h3 {
+                font-size: 25px;
+            }
+
+        .revenue-card {
+            padding: 22px;
+        }
+
+            .revenue-card h3 {
+                font-size: 25px;
+            }
+
+        .booking-table-card {
+            padding: 18px 12px;
+        }
+
+        .table-heading {
+            font-size: 19px;
+        }
+    }
+
+    @@media (max-width: 400px) {
+
+        .summary-card {
+            padding: 16px;
+        }
+
+            .summary-card h3 {
+                font-size: 23px;
+            }
+
+        .revenue-card h3 {
+            font-size: 22px;
+        }
+    }
+</style>
+
+<div class="container dashboard-container">
+
+    <!-- HEADER -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4 header-section">
+
+        <div>
+            <h2 class="page-title">Hotel Bookings</h2>
+
+            <p class="page-subtitle">
+                Manage all bookings received for your hotel.
+            </p>
+        </div>
+
+        <a asp-controller="Hotel"
+           asp-action="MyProfile"
+           class="btn btn-outline-secondary back-btn">
+
+            <i class="bi bi-arrow-left me-1"></i>
+            Back to Hotels
+
+        </a>
+
+    </div>
+
+    <!-- SUMMARY CARDS -->
+
+    <div class="row g-3">
+
+        <div class="col-6 col-md-3">
+            <div class="summary-card">
+
+                <div class="summary-icon icon-blue">
+                    <i class="bi bi-calendar-check"></i>
+                </div>
+
+                <p>Total Bookings</p>
+
+                <h3>@totalBookings</h3>
+
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="summary-card">
+
+                <div class="summary-icon icon-yellow">
+                    <i class="bi bi-clock-history"></i>
+                </div>
+
+                <p>Pending</p>
+
+                <h3 class="text-warning">@pending</h3>
+
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="summary-card">
+
+                <div class="summary-icon icon-green">
+                    <i class="bi bi-check-circle"></i>
+                </div>
+
+                <p>Confirmed</p>
+
+                <h3 class="text-success">@confirmed</h3>
+
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="summary-card">
+
+                <div class="summary-icon icon-red">
+                    <i class="bi bi-x-circle"></i>
+                </div>
+
+                <p>Cancelled</p>
+
+                <h3 class="text-danger">@cancelled</h3>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- REVENUE -->
+
+    <div class="revenue-card">
+
+        <div>
+            <p>Total Paid Revenue</p>
+
+            <h3>₹@revenue.ToString("N2")</h3>
+
+            <small class="text-white-50">
+                Revenue from successfully paid bookings
+            </small>
+        </div>
+
+        <div class="revenue-icon">
+            <i class="bi bi-wallet2"></i>
+        </div>
+
+    </div>
+
+    <!-- BOOKINGS TABLE -->
+
+    <div class="booking-table-card">
+
+        <h4 class="table-heading">
+            <i class="bi bi-list-ul me-2"></i>
+            All Bookings
+        </h4>
+
+        @if (Model == null || !Model.Any())
+        {
+            <div class="empty-state">
+
+                <div class="empty-icon">
+                    <i class="bi bi-calendar-x"></i>
+                </div>
+
+                <h4>No Bookings Yet</h4>
+
+                <p>
+                    You haven't received any bookings for this hotel.
+                    New bookings will appear here.
+                </p>
+
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer ID</th>
+                            <th>Room</th>
+                            <th>Room Type</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Guests</th>
+                            <th>Total Amount</th>
+                            <th>Payment</th>
+                            <th>Status</th>
+                            <th>Booked On</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @foreach (var booking in Model)
+                        {
+                            <tr>
+
+                                <td>
+                                    <span class="booking-id">
+                                        #@booking.Id
+                                    </span>
+                                </td>
+
+                                <td>@booking.UserId</td>
+
+                                <td>@booking.RoomNumber</td>
+
+                                <td>@booking.RoomType</td>
+
+                                <td>
+                                    @booking.CheckInDate.ToString("dd MMM yyyy")
+                                </td>
+
+                                <td>
+                                    @booking.CheckOutDate.ToString("dd MMM yyyy")
+                                </td>
+
+                                <td>@booking.NumberOfGuests</td>
+
+                                <td>
+                                    <span class="amount">
+                                        ₹@booking.TotalAmount.ToString("N2")
+                                    </span>
+                                </td>
+
+                                <td>
+                                    @if (booking.IsPaid)
+                                    {
+                                        <span class="payment-status paid">
+                                            <i class="bi bi-check-circle-fill me-1"></i>
+                                            Paid
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="payment-status unpaid">
+                                            <i class="bi bi-exclamation-circle-fill me-1"></i>
+                                            Unpaid
+                                        </span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <span class="status @booking.Status.ToString()">
+                                        @booking.Status
+                                    </span>
+                                </td>
+
+                                <td>
+                                    @booking.BookingDate.ToString("dd MMM yyyy")
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+        }
+
+    </div>
+
+</div>

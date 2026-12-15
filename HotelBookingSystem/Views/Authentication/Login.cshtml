@@ -1,0 +1,235 @@
+﻿@model HotelBookingSystem.Models.Dtos.LoginDto
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+    }
+
+    .login-container {
+        min-height: 85vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 15px;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 460px;
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 18px;
+        padding: 38px;
+        box-shadow: 0 5px 25px rgba(0,0,0,.08);
+    }
+
+    .login-icon {
+        width: 65px;
+        height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 18px;
+        background: rgba(197,139,53,.12);
+        color: var(--gold);
+        border-radius: 50%;
+        font-size: 29px;
+    }
+
+    .login-title {
+        color: var(--dark);
+        font-size: 30px;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .login-subtitle {
+        color: #777;
+        font-size: 14px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .form-label {
+        color: var(--dark);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .form-control {
+        min-height: 48px;
+        padding: 11px 14px;
+        border: 1px solid #ddd;
+        border-radius: 9px;
+        font-size: 15px;
+        transition: .2s;
+    }
+
+        .form-control:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 .2rem rgba(197,139,53,.15);
+        }
+
+    .text-danger {
+        font-size: 13px;
+        display: block;
+        margin-top: 5px;
+    }
+
+    .login-btn {
+        width: 100%;
+        min-height: 48px;
+        background: var(--gold);
+        color: white;
+        border: none;
+        border-radius: 9px;
+        font-weight: 700;
+        font-size: 16px;
+        margin-top: 10px;
+        transition: .3s;
+    }
+
+        .login-btn:hover {
+            background: var(--dark);
+            color: white;
+        }
+
+    .register-text {
+        color: #777;
+        font-size: 14px;
+        margin-top: 25px;
+        text-align: center;
+    }
+
+    .register-link {
+        color: var(--gold);
+        font-weight: 700;
+        text-decoration: none;
+        margin-left: 4px;
+    }
+
+        .register-link:hover {
+            color: var(--dark);
+            text-decoration: underline;
+        }
+
+    @@media (max-width: 576px) {
+        .login-container {
+            min-height: 80vh;
+            padding: 25px 12px;
+        }
+
+        .login-card {
+            padding: 28px 20px;
+            border-radius: 14px;
+        }
+
+        .login-title {
+            font-size: 26px;
+        }
+
+        .login-subtitle {
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .form-control {
+            font-size: 14px;
+        }
+    }
+</style>
+
+<div class="container-fluid login-container">
+
+    <div class="login-card">
+
+        <div class="login-icon">
+            <i class="bi bi-person-lock"></i>
+        </div>
+
+        <h2 class="login-title">
+            Welcome Back
+        </h2>
+
+        <p class="login-subtitle">
+            Login to your account to continue.
+        </p>
+
+        <form asp-controller="Authentication"
+              asp-action="Login"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+
+                <label asp-for="Email" class="form-label">
+                    <i class="bi bi-envelope me-1"></i>
+                    Email Address
+                </label>
+
+                <input asp-for="Email"
+                       type="email"
+                       class="form-control"
+                       placeholder="Enter your email" />
+
+                <span asp-validation-for="Email"
+                      class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label asp-for="Password" class="form-label">
+                    <i class="bi bi-lock me-1"></i>
+                    Password
+                </label>
+
+                <input asp-for="Password"
+                       type="password"
+                       class="form-control"
+                       placeholder="Enter your password" />
+
+                <span asp-validation-for="Password"
+                      class="text-danger"></span>
+
+            </div>
+
+            <button type="submit" class="login-btn">
+                <i class="bi bi-box-arrow-in-right me-2"></i>
+                Login
+            </button>
+
+        </form>
+
+        <div class="register-text">
+            Don't have an account?
+
+            <a asp-controller="Authentication"
+               asp-action="Registration"
+               class="register-link">
+                Register
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

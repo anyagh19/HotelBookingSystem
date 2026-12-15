@@ -1,0 +1,319 @@
+﻿@model HotelBookingSystem.Models.Dtos.UpdateHotelDto
+
+@{
+    ViewData["Title"] = "Update Hotel";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+    }
+
+    .update-container {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 45px 20px;
+    }
+
+    .update-card {
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 18px;
+        padding: 35px;
+        box-shadow: 0 5px 22px rgba(0,0,0,.07);
+    }
+
+    .page-title {
+        color: var(--dark);
+        font-size: clamp(25px, 4vw, 32px);
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .page-subtitle {
+        text-align: center;
+        color: #777;
+        margin-bottom: 30px;
+    }
+
+    .form-label {
+        color: var(--dark);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .form-control {
+        border: 1px solid #ddd;
+        border-radius: 9px;
+        padding: 11px 13px;
+        min-height: 45px;
+        font-size: 15px;
+        transition: .2s;
+    }
+
+    textarea.form-control {
+        min-height: 90px;
+        resize: vertical;
+    }
+
+    .form-control:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 .2rem rgba(197,139,53,.15);
+    }
+
+    .text-danger {
+        font-size: 13px;
+        margin-top: 5px;
+        display: block;
+    }
+
+    .btn-save {
+        background: var(--gold);
+        color: white;
+        border: none;
+        border-radius: 9px;
+        padding: 13px 20px;
+        font-weight: 700;
+        transition: .3s;
+    }
+
+        .btn-save:hover {
+            background: var(--dark);
+            color: white;
+        }
+
+    .btn-cancel {
+        background: var(--dark);
+        color: white;
+        border: none;
+        border-radius: 9px;
+        padding: 13px 20px;
+        font-weight: 600;
+        transition: .3s;
+        text-decoration: none;
+    }
+
+        .btn-cancel:hover {
+            background: #293b59;
+            color: white;
+        }
+
+    .form-actions {
+        margin-top: 25px;
+    }
+
+    @@media (max-width: 768px) {
+        .update-container {
+            padding: 30px 15px;
+        }
+
+        .update-card {
+            padding: 25px 20px;
+        }
+    }
+
+    @@media (max-width: 576px) {
+        .update-container {
+            padding: 20px 12px;
+        }
+
+        .update-card {
+            padding: 22px 16px;
+            border-radius: 13px;
+        }
+
+        .page-title {
+            font-size: 25px;
+        }
+
+        .page-subtitle {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .form-control {
+            font-size: 14px;
+        }
+
+        .form-actions .btn,
+        .form-actions a {
+            width: 100%;
+            display: block;
+        }
+    }
+</style>
+
+<div class="container-fluid update-container">
+
+    <div class="row justify-content-center">
+        <div class="col-12">
+
+            <div class="update-card">
+
+                <h2 class="page-title">
+                    <i class="bi bi-building me-2"></i>
+                    Update Hotel Details
+                </h2>
+
+                <p class="page-subtitle">
+                    Update your hotel's information and contact details.
+                </p>
+
+                <form asp-controller="Hotel"
+                      asp-action="UpdateHotel"
+                      asp-route-id="@ViewBag.HotelId"
+                      method="post">
+
+                    @Html.AntiForgeryToken()
+
+                    <div asp-validation-summary="ModelOnly"
+                         class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Name" class="form-label">
+                            Hotel Name
+                        </label>
+
+                        <input asp-for="Name"
+                               class="form-control"
+                               placeholder="Enter hotel name" />
+
+                        <span asp-validation-for="Name"
+                              class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Address" class="form-label">
+                            Address
+                        </label>
+
+                        <textarea asp-for="Address"
+                                  class="form-control"
+                                  rows="2"
+                                  placeholder="Enter complete hotel address"></textarea>
+
+                        <span asp-validation-for="Address"
+                              class="text-danger"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="City" class="form-label">
+                                City
+                            </label>
+
+                            <input asp-for="City"
+                                   class="form-control"
+                                   placeholder="Enter city" />
+
+                            <span asp-validation-for="City"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Country" class="form-label">
+                                Country
+                            </label>
+
+                            <input asp-for="Country"
+                                   class="form-control"
+                                   placeholder="Enter country" />
+
+                            <span asp-validation-for="Country"
+                                  class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="PhoneNumber" class="form-label">
+                                Phone Number
+                            </label>
+
+                            <input asp-for="PhoneNumber"
+                                   class="form-control"
+                                   placeholder="Enter phone number" />
+
+                            <span asp-validation-for="PhoneNumber"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Email" class="form-label">
+                                Email
+                            </label>
+
+                            <input asp-for="Email"
+                                   class="form-control"
+                                   placeholder="Enter email address" />
+
+                            <span asp-validation-for="Email"
+                                  class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Website" class="form-label">
+                            Website
+                        </label>
+
+                        <input asp-for="Website"
+                               class="form-control"
+                               placeholder="https://example.com" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="NumberOfRooms" class="form-label">
+                            Number of Rooms
+                        </label>
+
+                        <input asp-for="NumberOfRooms"
+                               type="number"
+                               min="1"
+                               max="10000"
+                               class="form-control"
+                               placeholder="Enter number of rooms" />
+
+                        <span asp-validation-for="NumberOfRooms"
+                              class="text-danger"></span>
+                    </div>
+
+                    <div class="form-actions">
+
+                        <button type="submit"
+                                class="btn btn-save w-100">
+                            <i class="bi bi-check-circle me-2"></i>
+                            Save Changes
+                        </button>
+
+                        <a asp-controller="Hotel"
+                           asp-action="MyProfile"
+                           class="btn btn-cancel w-100 mt-2 text-center">
+                            <i class="bi bi-arrow-left me-2"></i>
+                            Cancel
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

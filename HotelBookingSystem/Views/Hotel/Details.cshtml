@@ -1,0 +1,523 @@
+﻿
+@model HotelBookingSystem.Models.Dtos.HotelDetailsDto
+
+@{
+    ViewData["Title"] = "Hotel Details";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --gold-dark: #a87327;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .hotel-details {
+        max-width: 1200px;
+        padding: 40px 15px;
+        margin: auto;
+    }
+
+    /* Hotel Header */
+
+    .hotel-hero {
+        background: var(--dark);
+        color: white;
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 40px;
+        box-shadow: 0 8px 30px rgba(16, 27, 48, .12);
+        position: relative;
+        overflow: hidden;
+    }
+
+        .hotel-hero::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            border: 35px solid rgba(255,255,255,.04);
+            border-radius: 50%;
+            right: -55px;
+            top: -80px;
+        }
+
+        .hotel-hero h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+    .hotel-address {
+        color: #d5d9e0;
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .hotel-location {
+        color: #b9c1cf;
+        font-size: 14px;
+    }
+
+    /* Hotel Stats */
+
+    .hotel-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .stat-box {
+        background: rgba(255,255,255,.09);
+        padding: 15px 22px;
+        border-radius: 12px;
+        min-width: 150px;
+    }
+
+        .stat-box small {
+            color: #cbd1dc;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .stat-box strong {
+            font-size: 20px;
+            color: white;
+        }
+
+    /* Section Header */
+
+    .rooms-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+        .rooms-heading h3 {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--dark);
+            margin: 0;
+        }
+
+    .room-count {
+        background: #f2e6d2;
+        color: var(--gold-dark);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    /* Room Cards */
+
+    .room-card {
+        background: white;
+        border-radius: 16px;
+        padding: 25px;
+        height: 100%;
+        border: 1px solid #eee;
+        box-shadow: 0 5px 20px rgba(0,0,0,.05);
+        transition: all .3s ease;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .room-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(16,27,48,.12);
+            border-color: #ead4b0;
+        }
+
+    .room-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .room-number {
+        color: var(--dark);
+        font-size: 21px;
+        font-weight: 800;
+        margin: 0;
+    }
+
+    .available-badge {
+        background: #e6f6ec;
+        color: #198754;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    .room-type {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .room-detail {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 12px 0;
+        border-bottom: 1px solid #f0f0f0;
+        font-size: 14px;
+    }
+
+        .room-detail span {
+            color: #777;
+        }
+
+        .room-detail strong {
+            color: var(--dark);
+            text-align: right;
+        }
+
+    .room-price {
+        color: var(--gold);
+        font-size: 24px;
+        font-weight: 800;
+        margin: 20px 0 5px;
+    }
+
+    .price-label {
+        color: #888;
+        font-size: 12px;
+    }
+
+    .room-description {
+        color: #777;
+        font-size: 13px;
+        line-height: 1.7;
+        margin: 15px 0 20px;
+    }
+
+    .room-footer {
+        margin-top: auto;
+    }
+
+    .book-btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background: var(--gold);
+        color: white;
+        padding: 12px 20px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: .25s;
+    }
+
+        .book-btn:hover {
+            background: var(--gold-dark);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+    /* Empty State */
+
+    .empty-state {
+        background: white;
+        border-radius: 16px;
+        padding: 55px 20px;
+        text-align: center;
+        border: 1px solid #eee;
+        box-shadow: 0 5px 20px rgba(0,0,0,.04);
+    }
+
+    .empty-icon {
+        font-size: 45px;
+        margin-bottom: 15px;
+    }
+
+    .empty-state h4 {
+        color: var(--dark);
+        font-weight: 800;
+    }
+
+    .empty-state p {
+        color: #888;
+        margin: 0;
+    }
+
+    /* Back Button */
+
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid #d5d5d5;
+        border-radius: 25px;
+        padding: 11px 22px;
+        color: var(--dark);
+        text-decoration: none;
+        font-weight: 600;
+        transition: .25s;
+        background: white;
+    }
+
+        .back-btn:hover {
+            background: var(--dark);
+            color: white;
+            border-color: var(--dark);
+        }
+
+    /* Responsive */
+
+    @@media (max-width: 767px) {
+
+        .hotel-details {
+            padding: 22px 14px;
+        }
+
+        .hotel-hero {
+            padding: 28px 22px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+            .hotel-hero h2 {
+                font-size: 25px;
+            }
+
+        .hotel-stats {
+            gap: 10px;
+        }
+
+        .stat-box {
+            flex: 1 1 130px;
+            min-width: 0;
+            padding: 13px;
+        }
+
+            .stat-box strong {
+                font-size: 17px;
+            }
+
+        .rooms-heading h3 {
+            font-size: 22px;
+        }
+
+        .room-card {
+            padding: 22px;
+        }
+    }
+
+    @@media (max-width: 380px) {
+
+        .hotel-hero h2 {
+            font-size: 22px;
+        }
+
+        .room-top {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .rooms-heading {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    }
+</style>
+
+<div class="container hotel-details">
+
+    <!-- Hotel Information -->
+
+    <div class="hotel-hero">
+
+        <h2>@Model.Name</h2>
+
+        <p class="hotel-address">
+            📍 @Model.Address
+        </p>
+
+        <p class="hotel-location">
+            @Model.City, @Model.Country
+        </p>
+
+        <div class="hotel-stats">
+
+            <div class="stat-box">
+
+                <small>Total Rooms</small>
+
+                <strong>
+                    @Model.NumberOfRooms
+                </strong>
+
+            </div>
+
+            <div class="stat-box">
+
+                <small>Location</small>
+
+                <strong>
+                    @Model.City
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Available Rooms -->
+
+    <div class="rooms-heading">
+
+        <h3>Explore Our Rooms</h3>
+
+        @if (Model.Rooms != null && Model.Rooms.Any())
+        {
+            <span class="room-count">
+                @Model.Rooms.Count() Rooms Available
+            </span>
+        }
+
+    </div>
+
+    @if (Model.Rooms != null && Model.Rooms.Any())
+    {
+        <div class="row g-4">
+
+            @foreach (var room in Model.Rooms)
+            {
+                <div class="col-xl-4 col-md-6 col-12">
+
+                    <div class="room-card">
+
+                        <!-- Room Header -->
+
+                        <div class="room-top">
+
+                            <h5 class="room-number">
+                                Room @room.RoomNumber
+                            </h5>
+
+                            <span class="available-badge">
+                                ● Available
+                            </span>
+
+                        </div>
+
+                        <p class="room-type">
+                            @room.RoomType
+                        </p>
+
+                        <!-- Room Details -->
+
+                        <div class="room-detail">
+
+                            <span>Room Number</span>
+
+                            <strong>
+                                @room.RoomNumber
+                            </strong>
+
+                        </div>
+
+                        <div class="room-detail">
+
+                            <span>Guest Capacity</span>
+
+                            <strong>
+                                @room.Capacity Person(s)
+                            </strong>
+
+                        </div>
+
+                        <!-- Price -->
+
+                        <div>
+
+                            <p class="room-price">
+                                ₹@room.PricePerNight
+                            </p>
+
+                            <small class="price-label">
+                                Per Night
+                            </small>
+
+                        </div>
+
+                        <!-- Description -->
+                        @if (!string.IsNullOrWhiteSpace(room.Description))
+                        {
+                            <p class="room-description">
+                                @room.Description
+                            </p>
+                        }
+
+                        <!-- Booking Button -->
+
+                        <div class="room-footer">
+
+                            <a asp-controller="Booking"
+                               asp-action="CreateBooking"
+                               asp-route-roomId="@room.Id"
+                               class="book-btn">
+
+                                Book This Room →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+
+            <div class="empty-icon">
+                🏨
+            </div>
+
+            <h4>No Rooms Available</h4>
+
+            <p>
+                Sorry, there are currently no rooms available in this hotel.
+                Please check back later.
+            </p>
+
+        </div>
+    }
+
+    <!-- Back to Search -->
+
+    <div class="mt-4">
+
+        <a asp-controller="Hotel"
+           asp-action="Index"
+           class="back-btn">
+
+            ← Back to Search
+
+        </a>
+
+    </div>
+
+</div>

@@ -1,0 +1,296 @@
+﻿@model List<HotelBookingSystem.Models.Dtos.HotelProfileDto>
+
+@{
+    ViewData["Title"] = "My Hotels";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+    }
+
+    .profile-container {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 45px 25px;
+    }
+
+    .profile-title {
+        color: var(--dark);
+        font-size: clamp(26px, 4vw, 36px);
+        font-weight: 800;
+        margin-bottom: 8px;
+    }
+
+    .subtitle {
+        color: #777;
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    .hotel-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .hotel-card {
+        background: white;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 3px 15px rgba(0,0,0,.07);
+        transition: all .3s ease;
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        color: inherit;
+        border: 1px solid #eee;
+        min-width: 0;
+    }
+
+        .hotel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,.12);
+            border-color: var(--gold);
+            color: inherit;
+        }
+
+        .hotel-card h3 {
+            color: var(--dark);
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            overflow-wrap: anywhere;
+        }
+
+    .hotel-icon {
+        color: var(--gold);
+        margin-right: 8px;
+    }
+
+    .hotel-card hr {
+        border-color: #e8e8e8;
+        margin: 5px 0 18px;
+    }
+
+    .hotel-info {
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 12px;
+        overflow-wrap: anywhere;
+    }
+
+        .hotel-info strong {
+            color: var(--dark);
+        }
+
+    .view-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--gold);
+        color: white;
+        padding: 11px 20px;
+        border-radius: 25px;
+        font-weight: 600;
+        margin-top: auto;
+        padding-top: 11px;
+        text-align: center;
+        transition: .3s;
+    }
+
+    .hotel-card:hover .view-btn {
+        background: var(--dark);
+    }
+
+    .empty-card {
+        padding: 45px 25px;
+        text-align: center;
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 3px 15px rgba(0,0,0,.07);
+        border: 1px solid #eee;
+    }
+
+    .empty-icon {
+        font-size: 48px;
+        color: var(--gold);
+        margin-bottom: 15px;
+    }
+
+    .empty-card h4 {
+        color: var(--dark);
+        font-weight: 700;
+        margin-bottom: 12px;
+    }
+
+    .register-btn {
+        display: inline-block;
+        background: var(--gold);
+        color: white;
+        padding: 12px 25px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 12px;
+        transition: .3s;
+    }
+
+        .register-btn:hover {
+            background: var(--dark);
+            color: white;
+        }
+
+    /* Tablet */
+    @@media (max-width: 992px) {
+        .hotel-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .profile-container {
+            padding: 35px 20px;
+        }
+    }
+
+    /* Mobile */
+    @@media (max-width: 576px) {
+        .profile-container {
+            padding: 28px 15px;
+        }
+
+        .profile-title {
+            font-size: 27px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .hotel-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .hotel-card {
+            padding: 22px;
+        }
+
+            .hotel-card h3 {
+                font-size: 20px;
+            }
+
+        .hotel-info {
+            font-size: 14px;
+        }
+
+        .view-btn {
+            width: 100%;
+            padding: 12px;
+        }
+
+        .empty-card {
+            padding: 35px 18px;
+        }
+
+        .register-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="container-fluid profile-container">
+
+    <h1 class="profile-title">My Hotels</h1>
+
+    <p class="subtitle">
+        Select a hotel to manage its rooms and bookings.
+    </p>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="hotel-grid">
+
+            @foreach (var hotel in Model)
+            {
+                <a asp-controller="Hotel"
+                   asp-action="HotelDashboard"
+                   asp-route-hotelId="@hotel.Id"
+                   class="hotel-card">
+
+                    <h3>
+                        <i class="bi bi-building hotel-icon"></i>
+                        @hotel.Name
+                    </h3>
+
+                    <hr />
+
+                    <p class="hotel-info">
+                        <strong>Hotel ID:</strong> @hotel.Id
+                    </p>
+
+                    <p class="hotel-info">
+                        <strong>Address:</strong> @hotel.Address
+                    </p>
+
+                    <p class="hotel-info">
+                        <strong>City:</strong> @hotel.City
+                    </p>
+
+                    <p class="hotel-info">
+                        <strong>Country:</strong> @hotel.Country
+                    </p>
+
+                    <p class="hotel-info">
+                        <strong>Phone:</strong> @hotel.PhoneNumber
+                    </p>
+
+                    <p class="hotel-info">
+                        <strong>Total Rooms:</strong> @hotel.NumberOfRooms
+                    </p>
+
+                    <span class="view-btn">
+                        Manage Hotel
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </span>
+
+                </a>
+            }
+
+        </div>
+    }
+    else
+    {
+        <div class="empty-card">
+
+            <div class="empty-icon">
+                <i class="bi bi-building"></i>
+            </div>
+
+            <h4>No Hotel Registered</h4>
+
+            <p class="text-muted">
+                Register your hotel to get started.
+            </p>
+
+            <a asp-controller="Hotel"
+               asp-action="CreateHotel"
+               class="register-btn">
+                <i class="bi bi-plus-circle me-2"></i>
+                Register Hotel
+            </a>
+
+        </div>
+    }
+
+</div>

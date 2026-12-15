@@ -1,0 +1,168 @@
+﻿@model List<HotelBookingSystem.Models.Dtos.HotelSearchDto>
+
+@{
+    ViewData["Title"] = "Search Results";
+    string destination = ViewBag.Destination;
+}
+
+<style>
+    .results-container {
+        padding: 45px 5%;
+    }
+
+    .results-title {
+        color: #101b30;
+        font-weight: 800;
+        margin-bottom: 8px;
+    }
+
+    .results-subtitle {
+        color: #777;
+        margin-bottom: 30px;
+    }
+
+    .hotel-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .hotel-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,.08);
+        transition: .3s;
+    }
+
+        .hotel-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .hotel-card-content {
+        padding: 22px;
+    }
+
+    .hotel-card h3 {
+        color: #101b30;
+        font-weight: 700;
+    }
+
+    .hotel-card p {
+        color: #777;
+        margin-bottom: 10px;
+    }
+
+    .hotel-btn {
+        display: inline-block;
+        background: #c58b35;
+        color: white;
+        padding: 10px 22px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .hotel-btn:hover {
+            background: #a87327;
+            color: white;
+        }
+
+    .empty-result {
+        background: white;
+        padding: 45px;
+        text-align: center;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    }
+
+    @@media(max-width: 900px) {
+        .hotel-cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @@media(max-width: 600px) {
+        .hotel-cards {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="results-container">
+
+    <h1 class="results-title">
+        Hotels in @destination
+    </h1>
+
+    <p class="results-subtitle">
+        @Model.Count hotel(s) found for your destination.
+    </p>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="hotel-cards">
+
+            @foreach (var hotel in Model)
+            {
+                <div class="hotel-card">
+
+                    <div class="hotel-card-content">
+
+                        <h3>@hotel.Name</h3>
+
+                        <p>
+                            📍 @hotel.Address
+                        </p>
+
+                        <p>
+                            @hotel.City, @hotel.Country
+                        </p>
+
+                        <p>
+                            🛏️ @hotel.NumberOfRooms Rooms
+                        </p>
+
+                        <a asp-controller="Hotel"
+                           asp-action="Details"
+                           asp-route-id="@hotel.Id"
+                           class="hotel-btn">
+                            View Hotel
+                        </a>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+    else
+    {
+        <div class="empty-result">
+
+            <h3>No Hotels Found</h3>
+
+            <p>
+                We couldn't find any hotels in @destination.
+                Try searching for another destination.
+            </p>
+
+            <a asp-controller="Hotel"
+               asp-action="Index"
+               class="hotel-btn">
+                Search Again
+            </a>
+
+        </div>
+    }
+
+    <div class="mt-4">
+        <a asp-controller="Hotel"
+           asp-action="Index"
+           class="btn btn-outline-secondary">
+            ← Back to Home
+        </a>
+    </div>
+
+</div>

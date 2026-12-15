@@ -1,0 +1,252 @@
+﻿@model HotelBookingSystem.Models.Dtos.RegistrationDto
+
+@{
+    ViewData["Title"] = "Registration";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .registration-wrapper {
+        min-height: calc(100vh - 80px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 15px;
+    }
+
+    .registration-card {
+        width: 100%;
+        max-width: 520px;
+        background: #fff;
+        border-radius: 16px;
+        padding: 35px;
+        box-shadow: 0 10px 35px rgba(16, 27, 48, 0.10);
+        border: 1px solid #eee;
+    }
+
+    .registration-title {
+        color: var(--dark);
+        font-size: 29px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .registration-subtitle {
+        text-align: center;
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .form-label {
+        color: var(--dark);
+        font-weight: 600;
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+
+    .form-control,
+    .form-select {
+        min-height: 46px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        padding: 10px 13px;
+        font-size: 14px;
+    }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(197, 139, 53, 0.13);
+        }
+
+    .register-btn {
+        background: var(--dark);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 13px;
+        font-weight: 600;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+        .register-btn:hover {
+            background: var(--gold);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+    .login-link {
+        color: var(--gold);
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+        .login-link:hover {
+            color: var(--dark);
+            text-decoration: underline;
+        }
+
+    .text-danger {
+        font-size: 12px;
+    }
+
+    .validation-summary-errors ul {
+        margin-bottom: 0;
+        padding-left: 20px;
+    }
+
+    @@media (max-width: 576px) {
+        .registration-wrapper {
+            padding: 25px 12px;
+            min-height: auto;
+        }
+
+        .registration-card {
+            padding: 24px 18px;
+            border-radius: 12px;
+        }
+
+        .registration-title {
+            font-size: 25px;
+        }
+    }
+</style>
+
+<div class="registration-wrapper">
+    <div class="registration-card">
+
+        <h2 class="registration-title">Create Account</h2>
+
+        <p class="registration-subtitle">
+            Join us and discover your perfect stay.
+        </p>
+
+        <form asp-controller="Authentication"
+              asp-action="RegisterView"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FirstName" class="form-label">
+                        First Name
+                    </label>
+
+                    <input asp-for="FirstName"
+                           class="form-control"
+                           placeholder="Enter first name" />
+
+                    <span asp-validation-for="FirstName"
+                          class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label asp-for="LastName" class="form-label">
+                        Last Name
+                    </label>
+
+                    <input asp-for="LastName"
+                           class="form-control"
+                           placeholder="Enter last name" />
+
+                    <span asp-validation-for="LastName"
+                          class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label">
+                    Email Address
+                </label>
+
+                <input asp-for="Email"
+                       type="email"
+                       class="form-control"
+                       placeholder="Enter email address" />
+
+                <span asp-validation-for="Email"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Password" class="form-label">
+                    Password
+                </label>
+
+                <input asp-for="Password"
+                       type="password"
+                       class="form-control"
+                       placeholder="Enter password" />
+
+                <span asp-validation-for="Password"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ConfirmPassword" class="form-label">
+                    Confirm Password
+                </label>
+
+                <input asp-for="ConfirmPassword"
+                       type="password"
+                       class="form-control"
+                       placeholder="Confirm your password" />
+
+                <span asp-validation-for="ConfirmPassword"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Role" class="form-label">
+                    Register As
+                </label>
+
+                <select asp-for="Role" class="form-select">
+                    <option value="User">Normal User</option>
+                    <option value="Admin">Hotel Owner</option>
+                </select>
+
+                <span asp-validation-for="Role"
+                      class="text-danger"></span>
+            </div>
+
+            <button type="submit"
+                    class="btn register-btn w-100 mt-2">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+            <span class="text-muted">Already have an account?</span>
+
+            <a asp-controller="Authentication"
+               asp-action="Login"
+               class="login-link ms-1">
+                Login
+            </a>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

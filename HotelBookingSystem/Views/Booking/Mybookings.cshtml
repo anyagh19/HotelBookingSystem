@@ -1,0 +1,351 @@
+﻿@model IEnumerable<HotelBookingSystem.Models.Dtos.BookingResponseDto>
+
+@{
+    ViewData["Title"] = "My Bookings";
+}
+
+<style>
+    .my-bookings {
+        min-height: 75vh;
+        background: #f8f7f5;
+        padding: 55px 5%;
+    }
+
+    .booking-container {
+        max-width: 1150px;
+        margin: auto;
+    }
+
+    .booking-heading {
+        margin-bottom: 35px;
+    }
+
+        .booking-heading h1 {
+            color: #101b30;
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .booking-heading p {
+            color: #777;
+        }
+
+    .booking-card {
+        background: white;
+        border-radius: 14px;
+        padding: 25px;
+        margin-bottom: 22px;
+        box-shadow: 0 5px 20px rgba(0,0,0,.06);
+        border: 1px solid #eee;
+    }
+
+    .booking-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+        .booking-top h3 {
+            font-size: 22px;
+            font-weight: 750;
+            color: #101b30;
+            margin-bottom: 7px;
+        }
+
+    .booking-id {
+        color: #888;
+        font-size: 13px;
+    }
+
+    .booking-status {
+        padding: 8px 17px;
+        border-radius: 30px;
+        font-size: 13px;
+        font-weight: 700;
+        background: #e8f6ec;
+        color: #228044;
+        white-space: nowrap;
+    }
+
+    .booking-details {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px 20px;
+        padding: 25px 0;
+    }
+
+    .detail-item small {
+        display: block;
+        color: #888;
+        font-size: 13px;
+        margin-bottom: 9px;
+    }
+
+    .detail-item strong {
+        color: #101b30;
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+    .booking-bottom {
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .booking-amount small {
+        display: block;
+        color: #888;
+        margin-bottom: 5px;
+    }
+
+    .booking-amount strong {
+        font-size: 25px;
+        color: #c58b35;
+    }
+
+    .payment-status {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .paid {
+        color: #228044;
+    }
+
+    .unpaid {
+        color: #c58b35;
+    }
+
+    .back-btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 30px;
+        background: #c58b35;
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .back-btn:hover {
+            background: #a87326;
+            color: white;
+        }
+
+    .empty-bookings {
+        background: white;
+        padding: 65px 20px;
+        text-align: center;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    }
+
+    .empty-icon {
+        font-size: 65px;
+        margin-bottom: 15px;
+    }
+
+    .empty-bookings h2 {
+        color: #101b30;
+        font-weight: 750;
+        margin-bottom: 12px;
+    }
+
+    .empty-bookings p {
+        color: #777;
+        margin-bottom: 25px;
+    }
+
+    @@media (max-width: 850px) {
+        .booking-details {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .my-bookings {
+            padding: 40px 4%;
+        }
+    }
+
+    @@media (max-width: 550px) {
+        .my-bookings {
+            padding: 30px 15px;
+        }
+
+        .booking-heading h1 {
+            font-size: 28px;
+        }
+
+        .booking-card {
+            padding: 18px;
+        }
+
+        .booking-top {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+            .booking-top h3 {
+                font-size: 19px;
+            }
+
+        .booking-details {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px 12px;
+        }
+
+        .detail-item strong {
+            font-size: 14px;
+        }
+
+        .booking-bottom {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+            .booking-bottom .back-btn {
+                text-align: center;
+            }
+
+        .booking-amount strong {
+            font-size: 23px;
+        }
+    }
+</style>
+
+<div class="my-bookings">
+    <div class="booking-container">
+
+        <div class="booking-heading">
+            <h1>My Bookings</h1>
+            <p>Manage and view all your hotel reservations.</p>
+        </div>
+
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var booking in Model)
+            {
+                <div class="booking-card">
+
+                    <div class="booking-top">
+                        <div>
+                            <h3>🏨 @booking.HotelName</h3>
+
+                            <span class="booking-id">
+                                Booking ID: #@booking.Id
+                            </span>
+                        </div>
+
+                        <span class="booking-status">
+                            @booking.Status
+                        </span>
+                    </div>
+
+                    <div class="booking-details">
+
+                        <div class="detail-item">
+                            <small>🛏 Room Number</small>
+                            <strong>@booking.RoomNumber</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>🏷 Room Type</small>
+                            <strong>@booking.RoomType</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>📅 Check In</small>
+                            <strong>
+                                @booking.CheckInDate.ToString("dd MMM yyyy")
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>📅 Check Out</small>
+                            <strong>
+                                @booking.CheckOutDate.ToString("dd MMM yyyy")
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>👥 Guests</small>
+                            <strong>@booking.NumberOfGuests</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>🌙 Total Nights</small>
+                            <strong>@booking.TotalNights</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>💰 Price Per Night</small>
+                            <strong>
+                                ₹@booking.PricePerNight.ToString("N2")
+                            </strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <small>📆 Booking Date</small>
+                            <strong>
+                                @booking.BookingDate.ToString("dd MMM yyyy")
+                            </strong>
+                        </div>
+
+                    </div>
+
+                    <div class="booking-bottom">
+
+                        <div class="booking-amount">
+                            <small>Total Booking Amount</small>
+
+                            <strong>
+                                ₹@booking.TotalAmount.ToString("N2")
+                            </strong>
+
+                            <div class="payment-status @(booking.IsPaid ? "paid" : "unpaid")">
+                                @(booking.IsPaid ? "✓ Paid" : "● Payment Pending")
+                            </div>
+                        </div>
+
+                        <a asp-controller="Home"
+                           asp-action="Index"
+                           class="back-btn">
+                            Book Another Hotel
+                        </a>
+
+                    </div>
+
+                </div>
+            }
+        }
+        else
+        {
+            <div class="empty-bookings">
+                <div class="empty-icon">🏨</div>
+
+                <h2>No Bookings Yet!</h2>
+
+                <p>
+                    You haven't made any hotel reservations.
+                    Explore hotels and book your next stay.
+                </p>
+
+                <a asp-controller="Home"
+                   asp-action="Index"
+                   class="back-btn">
+                    Explore Hotels
+                </a>
+            </div>
+        }
+
+    </div>
+</div>

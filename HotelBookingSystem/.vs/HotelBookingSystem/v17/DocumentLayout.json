@@ -1,0 +1,1049 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\entities\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\entities\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\interface\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\interface\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\interface\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\interface\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\booking\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\booking\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\bookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\user\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\user\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\hotel\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\hotel\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\hotel\\createbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\hotel\\createbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\hotel\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\hotel\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\booking\\hotelbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\booking\\hotelbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\authentication\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\authentication\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\authentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\authentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\updatehotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\updatehotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\myhotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\myhotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\hotelrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\hotelrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\hoteldashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\hoteldashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\admin\\createroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\admin\\createroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\bookingpagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\bookingpagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\hotelbookingsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\hotelbookingsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\hoteldetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\hoteldetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\roomdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\roomdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\hotelsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\hotelsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\interface\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\interface\\iroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\updateroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\updateroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createroomresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\hotelprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\hotelprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\interface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\updatehoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\updatehoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createhoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createhoteldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createuserresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\createhotelresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\createhotelresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\migrations\\20261214160856_authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:migrations\\20261214160856_authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\services\\interface\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:services\\interface\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|d:\\myown\\hotelbookingssytem\\hotelbookingsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C60B19DF-6289-470F-8916-A7100EB97EB8}|HotelBookingSystem.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\RoomService.cs",
+              "RelativeDocumentMoniker": "services\\RoomService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\RoomService.cs",
+              "RelativeToolTip": "services\\RoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:32:02.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\UserService.cs",
+              "RelativeDocumentMoniker": "services\\UserService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\UserService.cs",
+              "RelativeToolTip": "services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:31:59.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Authentication.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Authentication.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Authentication.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Authentication.cs",
+              "RelativeToolTip": "Models\\Entities\\Authentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:02:09.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Booking.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Booking.cs",
+              "RelativeToolTip": "Models\\Entities\\Booking.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:23:32.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Hotel.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Hotel.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Hotel.cs",
+              "RelativeToolTip": "Models\\Entities\\Hotel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:30:32.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Room.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\Room.cs",
+              "RelativeToolTip": "Models\\Entities\\Room.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvy0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:05:53.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\User.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA7wBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:02:22.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HotelService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\HotelService.cs",
+              "RelativeDocumentMoniker": "services\\HotelService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\HotelService.cs",
+              "RelativeToolTip": "services\\HotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:18:45.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\BookingService.cs",
+              "RelativeDocumentMoniker": "services\\BookingService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\BookingService.cs",
+              "RelativeToolTip": "services\\BookingService.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAUwMoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:26:41.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IHotelService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IHotelService.cs",
+              "RelativeDocumentMoniker": "services\\Interface\\IHotelService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IHotelService.cs",
+              "RelativeToolTip": "services\\Interface\\IHotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:19:06.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IBookingService.cs",
+              "RelativeDocumentMoniker": "services\\Interface\\IBookingService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IBookingService.cs",
+              "RelativeToolTip": "services\\Interface\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:26:13.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:30:00.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomController.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "Controllers\\RoomController.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAUwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:33:07.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HotelController.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\HotelController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HotelController.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\HotelController.cs",
+              "RelativeToolTip": "Controllers\\HotelController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAmwLwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:23:35.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingController.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Controllers\\BookingController.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAiwBkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:27:14.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwBkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:29:44.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Mybookings.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Booking\\Mybookings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Booking\\Mybookings.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Booking\\Mybookings.cshtml",
+              "RelativeToolTip": "Views\\Booking\\Mybookings.cshtml",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAUwF8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T01:01:44.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingResponseDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\BookingResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\BookingResponseDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\BookingResponseDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\BookingResponseDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:33:41.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotel\\Details.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\Details.cshtml",
+              "RelativeToolTip": "Views\\Hotel\\Details.cshtml",
+              "ViewState": "AgIAAP8BAAAAAAAAAAAAAAsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T23:17:35.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAUwC4BAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T14:23:16.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAN4BAAAAAAAAAAAAAPYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T14:21:18.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SearchResults.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\User\\SearchResults.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\SearchResults.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\User\\SearchResults.cshtml",
+              "RelativeToolTip": "Views\\User\\SearchResults.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T23:07:38.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T14:23:08.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateBooking.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\CreateBooking.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotel\\CreateBooking.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\CreateBooking.cshtml",
+              "RelativeToolTip": "Views\\Hotel\\CreateBooking.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T23:39:27.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotel\\Confirmation.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Hotel\\Confirmation.cshtml",
+              "RelativeToolTip": "Views\\Hotel\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T23:59:54.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HotelBookings.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Booking\\HotelBookings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Booking\\HotelBookings.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Booking\\HotelBookings.cshtml",
+              "RelativeToolTip": "Views\\Booking\\HotelBookings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T00:16:11.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Authentication\\Registration.cshtml",
+              "RelativeDocumentMoniker": "Views\\Authentication\\Registration.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Authentication\\Registration.cshtml",
+              "RelativeToolTip": "Views\\Authentication\\Registration.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T15:03:34.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Authentication\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Authentication\\Login.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Authentication\\Login.cshtml",
+              "RelativeToolTip": "Views\\Authentication\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T15:19:35.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateHotel.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\UpdateHotel.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\UpdateHotel.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\UpdateHotel.cshtml",
+              "RelativeToolTip": "Views\\Admin\\UpdateHotel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T22:19:27.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MyProfile.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\MyProfile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\MyProfile.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\MyProfile.cshtml",
+              "RelativeToolTip": "Views\\Admin\\MyProfile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T22:13:33.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Myhotel.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\Myhotel.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Myhotel.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\Myhotel.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Myhotel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T21:57:43.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HotelRooms.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\HotelRooms.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HotelRooms.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\HotelRooms.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HotelRooms.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T22:54:20.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DashBoard.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\DashBoard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\DashBoard.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\DashBoard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\DashBoard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T17:30:36.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HotelDashboard.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\HotelDashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\HotelDashboard.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\HotelDashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\HotelDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T22:46:44.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateRoom.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\CreateRoom.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\CreateRoom.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Admin\\CreateRoom.cshtml",
+              "RelativeToolTip": "Views\\Admin\\CreateRoom.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T22:33:39.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BookingPageDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\BookingPageDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\BookingPageDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\BookingPageDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\BookingPageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:37:40.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:16:54.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HotelBookingSummaryDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelBookingSummaryDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\HotelBookingSummaryDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelBookingSummaryDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\HotelBookingSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:34:11.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateBookingDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateBookingDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateBookingDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateBookingDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:33:10.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:35:04.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HotelDetailsDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelDetailsDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\HotelDetailsDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelDetailsDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\HotelDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:13:30.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RoomDetailsDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\RoomDetailsDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\RoomDetailsDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\RoomDetailsDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\RoomDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:35:30.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HotelSearchDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelSearchDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\HotelSearchDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelSearchDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\HotelSearchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:04:09.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IRoomService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IRoomService.cs",
+              "RelativeDocumentMoniker": "services\\Interface\\IRoomService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IRoomService.cs",
+              "RelativeToolTip": "services\\Interface\\IRoomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:31:43.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UpdateRoomDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\UpdateRoomDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\UpdateRoomDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\UpdateRoomDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\UpdateRoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:40:07.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CreateRoomResponseDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateRoomResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateRoomResponseDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateRoomResponseDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateRoomResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:31:12.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CreateRoomDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateRoomDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateRoomDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateRoomDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateRoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:30:47.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-14T22:18:52.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "HotelProfileDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelProfileDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\HotelProfileDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\HotelProfileDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\HotelProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:16:03.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IUserService.cs",
+              "RelativeDocumentMoniker": "services\\Interface\\IUserService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IUserService.cs",
+              "RelativeToolTip": "services\\Interface\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:31:48.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UpdateHotelDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\UpdateHotelDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\UpdateHotelDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\UpdateHotelDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\UpdateHotelDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:15:29.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateHotelDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateHotelDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateHotelDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateHotelDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateHotelDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:20:21.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateUserResponseDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateUserResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateUserResponseDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateUserResponseDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateUserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:47:00.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateUserDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateUserDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:45:23.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "services\\AuthenticationService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\AuthenticationService.cs",
+              "RelativeToolTip": "services\\AuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:30:46.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RegistrationDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\RegistrationDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\RegistrationDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\RegistrationDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\RegistrationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:36:07.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateHotelResponseDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateHotelResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\CreateHotelResponseDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\CreateHotelResponseDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\CreateHotelResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T17:22:33.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "services\\Interface\\IAuthenticationService.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\services\\Interface\\IAuthenticationService.cs",
+              "RelativeToolTip": "services\\Interface\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:31:09.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\LoginResponseDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\LoginResponseDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:25:47.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20261214160856_authentication.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Migrations\\20261214160856_authentication.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261214160856_authentication.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Migrations\\20261214160856_authentication.cs",
+              "RelativeToolTip": "Migrations\\20261214160856_authentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:08:57.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T14:18:07.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\LoginDto.cs",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Models\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:37:18.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T14:23:10.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Myown\\HotelBookingSSytem\\HotelBookingSystem\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T14:18:00.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

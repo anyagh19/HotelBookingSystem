@@ -1,0 +1,381 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - HotelBooking</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <style>
+        :root {
+            --gold: #c58b35;
+            --dark: #101b30;
+            --light: #f8f7f5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--light);
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: white;
+            padding: 16px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,.08);
+            position: relative;
+            z-index: 1000;
+        }
+
+        .brand {
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--dark);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+            .brand span {
+                color: var(--gold);
+            }
+
+        /* NAVIGATION LINKS */
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+            .nav-links a:not(.btn-gold) {
+                text-decoration: none;
+                color: var(--dark);
+                font-weight: 600;
+                transition: color .2s;
+            }
+
+                .nav-links a:not(.btn-gold):hover {
+                    color: var(--gold);
+                }
+
+        /* BUTTONS */
+
+        .btn-gold {
+            background: var(--gold);
+            color: white !important;
+            padding: 11px 22px;
+            border-radius: 30px;
+            border: none;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-block;
+            text-align: center;
+            transition: background .2s;
+            white-space: nowrap;
+        }
+
+            .btn-gold:hover {
+                background: #a87326;
+                color: white;
+            }
+
+        .welcome-user {
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        /* HAMBURGER BUTTON */
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            font-size: 28px;
+            color: var(--dark);
+            cursor: pointer;
+            padding: 5px 10px;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            flex: 1;
+            width: 100%;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 50px;
+        }
+
+            .footer h2 {
+                font-size: 25px;
+                margin-bottom: 10px;
+            }
+
+            .footer p {
+                margin-bottom: 5px;
+                color: #d5d9e0;
+            }
+
+        /* TABLET */
+
+        @@media (max-width: 900px) {
+
+            .navbar {
+                padding: 15px 4%;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .brand {
+                font-size: 24px;
+            }
+
+            .btn-gold {
+                padding: 10px 16px;
+            }
+        }
+
+        /* MOBILE */
+
+        @@media (max-width: 700px) {
+
+            .navbar {
+                flex-wrap: wrap;
+                padding: 14px 5%;
+            }
+
+            .brand {
+                font-size: 23px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding-top: 15px;
+            }
+
+                .nav-links.active {
+                    display: flex;
+                }
+
+                .nav-links a:not(.btn-gold) {
+                    padding: 12px 5px;
+                    border-bottom: 1px solid #eee;
+                }
+
+                .nav-links .btn-gold {
+                    width: 100%;
+                    margin-top: 10px;
+                }
+
+                .nav-links form {
+                    width: 100%;
+                }
+
+                    .nav-links form button {
+                        width: 100%;
+                        margin-top: 10px;
+                    }
+
+            .footer {
+                padding: 25px 12px;
+                margin-top: 30px;
+            }
+
+                .footer h2 {
+                    font-size: 22px;
+                }
+
+                .footer p {
+                    font-size: 13px;
+                }
+        }
+
+        /* SMALL MOBILE */
+
+        @@media (max-width: 380px) {
+
+            .brand {
+                font-size: 20px;
+            }
+
+            .menu-toggle {
+                font-size: 25px;
+            }
+
+            .navbar {
+                padding: 12px 4%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <!-- BRAND -->
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="brand">
+            🛏 Hotel<span>Booking</span>
+        </a>
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button type="button"
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            ☰
+        </button>
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-links" id="navLinks">
+
+            <a asp-controller="Home" asp-action="Index">Home</a>
+
+            
+
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-controller="Hotel"
+                       asp-action="Dashboard"
+                       class="btn-gold">
+                        My Dashboard
+                    </a>
+                }
+
+                <form asp-controller="Authentication"
+                      asp-action="LogoutView"
+                      method="post"
+                      style="margin:0">
+
+                    <button type="submit" class="btn-gold">
+                        Logout
+                    </button>
+
+                </form>
+                @if (User.IsInRole("User"))
+                {
+                    <a asp-controller="Booking"
+                       asp-action="MyBookingsView">
+                        My Bookings
+                    </a>
+                }
+            }
+            else
+            {
+                <a asp-controller="Authentication"
+                   asp-action="Login"
+                   class="btn-gold">
+                    Login
+                </a>
+
+                <a asp-controller="Authentication"
+                   asp-action="Registration"
+                   class="btn-gold">
+                    Register
+                </a>
+            }
+
+        </nav>
+
+    </header>
+
+    <!-- PAGE CONTENT -->
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <h2>HotelBooking</h2>
+
+        <p>Your comfort, our priority.</p>
+
+        <p>© @DateTime.Now.Year HotelBooking. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- SCRIPTS -->
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+            const isExpanded = navLinks.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isExpanded);
+
+            menuToggle.innerHTML = isExpanded ? "✕" : "☰";
+        });
+
+        // Close menu after clicking a navigation link
+        navLinks.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", function () {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.innerHTML = "☰";
+            });
+
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

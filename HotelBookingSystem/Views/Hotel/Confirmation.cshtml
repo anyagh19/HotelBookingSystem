@@ -1,0 +1,384 @@
+﻿@model HotelBookingSystem.Models.Dtos.BookingResponseDto
+
+@{
+    ViewData["Title"] = "Booking Confirmation";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+    }
+
+    body {
+        background: var(--light);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .confirmation-container {
+        max-width: 750px;
+        margin: 45px auto;
+        padding: 0 15px;
+    }
+
+    .confirmation-card {
+        background: #fff;
+        padding: 40px;
+        border-radius: 18px;
+        box-shadow: 0 5px 25px rgba(0,0,0,.07);
+        text-align: center;
+        border: 1px solid #eee;
+    }
+
+    /* SUCCESS ICON */
+
+    .success-icon {
+        width: 85px;
+        height: 85px;
+        background: #e8f8ee;
+        color: #198754;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 43px;
+        font-weight: 700;
+        margin: 0 auto 22px;
+        animation: successPop .5s ease;
+    }
+
+    @@keyframes successPop {
+        0% {
+            transform: scale(.5);
+            opacity: 0;
+        }
+
+        70% {
+            transform: scale(1.15);
+        }
+
+        100% {
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+
+    .confirmation-card h2 {
+        color: var(--dark);
+        font-size: 29px;
+        font-weight: 800;
+        margin-bottom: 10px;
+    }
+
+    .confirmation-subtitle {
+        color: #777;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 0;
+    }
+
+    .booking-id-box {
+        background: #f8f7f5;
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 8px;
+        margin-top: 20px;
+        color: var(--dark);
+        font-size: 14px;
+    }
+
+        .booking-id-box strong {
+            color: var(--gold);
+        }
+
+    /* BOOKING DETAILS */
+
+    .booking-details {
+        background: #f8f7f5;
+        padding: 25px;
+        border-radius: 12px;
+        margin-top: 30px;
+        text-align: left;
+    }
+
+        .booking-details h4 {
+            color: var(--dark);
+            font-size: 19px;
+            font-weight: 750;
+            margin-bottom: 18px;
+        }
+
+    .detail-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 0;
+        border-bottom: 1px solid #e5e5e5;
+        gap: 15px;
+    }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-row strong {
+            color: var(--dark);
+            font-size: 14px;
+            font-weight: 650;
+        }
+
+        .detail-row span {
+            color: #666;
+            font-size: 14px;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+    /* STATUS */
+
+    .status-badge {
+        display: inline-block;
+        background: #d1e7dd;
+        color: #198754 !important;
+        padding: 6px 13px;
+        border-radius: 20px;
+        font-size: 12px !important;
+        font-weight: 700;
+    }
+
+    /* TOTAL */
+
+    .total-row {
+        margin-top: 8px;
+        padding-top: 18px;
+    }
+
+    .total-price {
+        color: var(--gold) !important;
+        font-size: 24px !important;
+        font-weight: 800;
+    }
+
+    /* BUTTONS */
+
+    .action-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 28px;
+    }
+
+    .home-btn {
+        display: inline-block;
+        background: var(--gold);
+        color: white;
+        text-decoration: none;
+        padding: 13px 30px;
+        border-radius: 25px;
+        font-weight: 650;
+        transition: .3s;
+    }
+
+        .home-btn:hover {
+            background: #a87327;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+    .secondary-btn {
+        display: inline-block;
+        background: var(--dark);
+        color: white;
+        text-decoration: none;
+        padding: 13px 30px;
+        border-radius: 25px;
+        font-weight: 650;
+        transition: .3s;
+    }
+
+        .secondary-btn:hover {
+            background: #253957;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+    .thank-you {
+        color: #888;
+        font-size: 13px;
+        margin-top: 25px;
+        margin-bottom: 0;
+    }
+
+    /* RESPONSIVE */
+
+    @@media (max-width: 576px) {
+
+        .confirmation-container {
+            margin: 25px auto;
+            padding: 0 12px;
+        }
+
+        .confirmation-card {
+            padding: 28px 17px;
+            border-radius: 14px;
+        }
+
+        .success-icon {
+            width: 72px;
+            height: 72px;
+            font-size: 36px;
+        }
+
+        .confirmation-card h2 {
+            font-size: 24px;
+        }
+
+        .booking-details {
+            padding: 18px 14px;
+            margin-top: 25px;
+        }
+
+            .booking-details h4 {
+                font-size: 17px;
+            }
+
+        .detail-row {
+            gap: 10px;
+            padding: 13px 0;
+        }
+
+            .detail-row strong,
+            .detail-row span {
+                font-size: 12px;
+            }
+
+        .total-price {
+            font-size: 19px !important;
+        }
+
+        .action-buttons {
+            flex-direction: column;
+        }
+
+        .home-btn,
+        .secondary-btn {
+            width: 100%;
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="container confirmation-container">
+
+    <div class="confirmation-card">
+
+        <!-- SUCCESS ICON -->
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <!-- HEADING -->
+
+        <h2>Booking Confirmed!</h2>
+
+        <p class="confirmation-subtitle">
+            Your room has been successfully booked.
+            Thank you for choosing us!
+        </p>
+
+        <!-- BOOKING ID -->
+
+        <div class="booking-id-box">
+            Booking Reference:
+            <strong>#@Model.Id</strong>
+        </div>
+
+        <!-- BOOKING DETAILS -->
+
+        <div class="booking-details">
+
+            <h4>
+                <i class="bi bi-receipt me-2"></i>
+                Booking Details
+            </h4>
+
+            <div class="detail-row">
+                <strong>Booking ID</strong>
+                <span>#@Model.Id</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Room ID</strong>
+                <span>@Model.RoomId</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Check-in Date</strong>
+                <span>
+                    @Model.CheckInDate.ToString("dd MMM yyyy")
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Check-out Date</strong>
+                <span>
+                    @Model.CheckOutDate.ToString("dd MMM yyyy")
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Number of Guests</strong>
+                <span>@Model.NumberOfGuests</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Booking Status</strong>
+                <span class="status-badge">
+                    @Model.Status
+                </span>
+            </div>
+
+            <div class="detail-row total-row">
+                <strong>Total Amount</strong>
+
+                <span class="total-price">
+                    ₹@Model.TotalAmount.ToString("N2")
+                </span>
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="action-buttons">
+
+            <a asp-controller="Home"
+               asp-action="Index"
+               class="home-btn">
+
+                <i class="bi bi-house-door me-1"></i>
+                Back to Home
+
+            </a>
+
+            <a asp-controller="Booking"
+               asp-action="MyBookings"
+               class="secondary-btn">
+
+                <i class="bi bi-calendar-check me-1"></i>
+                My Bookings
+
+            </a>
+
+        </div>
+
+        <p class="thank-you">
+            Thank you for booking with us. We look forward to welcoming you!
+        </p>
+
+    </div>
+
+</div>

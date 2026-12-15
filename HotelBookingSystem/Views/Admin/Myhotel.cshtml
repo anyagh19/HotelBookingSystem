@@ -1,0 +1,425 @@
+﻿@model HotelBookingSystem.Models.Dtos.CreateHotelDto
+
+@{
+    ViewData["Title"] = "Register Hotel";
+}
+
+<style>
+    :root {
+        --gold: #c58b35;
+        --dark: #101b30;
+        --light: #f8f7f5;
+        --muted: #777;
+    }
+
+    body {
+        background: var(--light);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .hotel-page {
+        min-height: 85vh;
+        padding: 45px 15px;
+    }
+
+    .hotel-card {
+        max-width: 850px;
+        margin: auto;
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 30px rgba(16, 27, 48, 0.08);
+    }
+
+    /* Header */
+
+    .hotel-header {
+        background: var(--dark);
+        color: white;
+        padding: 30px 35px;
+        position: relative;
+    }
+
+        .hotel-header h2 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .hotel-header p {
+            color: #cbd5e1;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+    .header-icon {
+        position: absolute;
+        right: 35px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--gold);
+        font-size: 45px;
+    }
+
+    /* Form */
+
+    .hotel-body {
+        padding: 35px;
+    }
+
+    .section-title {
+        color: var(--dark);
+        font-size: 16px;
+        font-weight: 700;
+        padding-bottom: 12px;
+        margin-bottom: 22px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .form-label {
+        color: #263449;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .form-control {
+        min-height: 46px;
+        border: 1px solid #dce1e8;
+        border-radius: 8px;
+        padding: 10px 13px;
+        font-size: 14px;
+        transition: 0.2s;
+    }
+
+    textarea.form-control {
+        min-height: 95px;
+        resize: vertical;
+    }
+
+    .form-control:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 3px rgba(197, 139, 53, 0.12);
+    }
+
+    .form-control::placeholder {
+        color: #a0a6b0;
+        font-size: 13px;
+    }
+
+    .text-danger {
+        display: block;
+        font-size: 12px;
+        margin-top: 5px;
+    }
+
+    /* Submit Button */
+
+    .form-actions {
+        padding-top: 20px;
+        margin-top: 10px;
+        border-top: 1px solid #eee;
+    }
+
+    .btn-create {
+        background: var(--gold);
+        color: white;
+        border: none;
+        padding: 13px 20px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 700;
+        transition: 0.25s;
+    }
+
+        .btn-create:hover {
+            background: #a87327;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+    /* Tablet */
+
+    @@media (max-width: 768px) {
+        .hotel-page {
+            padding: 35px 15px;
+        }
+
+        .hotel-body {
+            padding: 28px;
+        }
+    }
+
+    /* Mobile */
+
+    @@media (max-width: 576px) {
+        .hotel-page {
+            padding: 22px 12px;
+        }
+
+        .hotel-header {
+            padding: 23px 20px;
+        }
+
+            .hotel-header h2 {
+                font-size: 21px;
+                padding-right: 35px;
+            }
+
+            .hotel-header p {
+                font-size: 13px;
+                line-height: 1.6;
+            }
+
+        .header-icon {
+            right: 17px;
+            font-size: 29px;
+        }
+
+        .hotel-body {
+            padding: 22px 18px;
+        }
+
+        .section-title {
+            font-size: 15px;
+        }
+
+        .form-control {
+            min-height: 44px;
+        }
+
+        .btn-create {
+            width: 100%;
+        }
+    }
+
+    @@media (prefers-reduced-motion: reduce) {
+        .btn-create {
+            transition: none;
+        }
+
+            .btn-create:hover {
+                transform: none;
+            }
+    }
+</style>
+
+<div class="hotel-page">
+
+    <div class="hotel-card">
+
+        <!-- Header -->
+
+        <div class="hotel-header">
+
+            <h2>Register Your Hotel</h2>
+
+            <p>
+                Add your hotel details and register your property on our platform.
+            </p>
+
+            <div class="header-icon">
+                <i class="bi bi-building-add"></i>
+            </div>
+
+        </div>
+
+        <!-- Form Body -->
+
+        <div class="hotel-body">
+
+            <form asp-controller="Hotel"
+                  asp-action="CreateHotel"
+                  method="post">
+
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly"
+                     class="alert alert-danger mb-4"></div>
+
+                <!-- Hotel Information -->
+
+                <div class="section-title">
+                    <i class="bi bi-building me-2"></i>
+                    Hotel Information
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="Name" class="form-label">
+                        Hotel Name *
+                    </label>
+
+                    <input asp-for="Name"
+                           class="form-control"
+                           placeholder="Enter hotel name" />
+
+                    <span asp-validation-for="Name"
+                          class="text-danger"></span>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="Address" class="form-label">
+                        Complete Address *
+                    </label>
+
+                    <textarea asp-for="Address"
+                              class="form-control"
+                              rows="3"
+                              placeholder="Enter complete hotel address"></textarea>
+
+                    <span asp-validation-for="Address"
+                          class="text-danger"></span>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label asp-for="City" class="form-label">
+                            City *
+                        </label>
+
+                        <input asp-for="City"
+                               class="form-control"
+                               placeholder="Enter city" />
+
+                        <span asp-validation-for="City"
+                              class="text-danger"></span>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label asp-for="Country" class="form-label">
+                            Country *
+                        </label>
+
+                        <input asp-for="Country"
+                               class="form-control"
+                               placeholder="Enter country" />
+
+                        <span asp-validation-for="Country"
+                              class="text-danger"></span>
+
+                    </div>
+
+                </div>
+
+                <!-- Contact Information -->
+
+                <div class="section-title mt-3">
+                    <i class="bi bi-telephone me-2"></i>
+                    Contact Information
+                </div>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label asp-for="PhoneNumber" class="form-label">
+                            Phone Number *
+                        </label>
+
+                        <input asp-for="PhoneNumber"
+                               type="tel"
+                               class="form-control"
+                               placeholder="Enter phone number" />
+
+                        <span asp-validation-for="PhoneNumber"
+                              class="text-danger"></span>
+
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+
+                        <label asp-for="Email" class="form-label">
+                            Hotel Email *
+                        </label>
+
+                        <input asp-for="Email"
+                               type="email"
+                               class="form-control"
+                               placeholder="Enter hotel email" />
+
+                        <span asp-validation-for="Email"
+                              class="text-danger"></span>
+
+                    </div>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label asp-for="Website" class="form-label">
+                        Website (Optional)
+                    </label>
+
+                    <input asp-for="Website"
+                           type="url"
+                           class="form-control"
+                           placeholder="https://example.com" />
+
+                    <span asp-validation-for="Website"
+                          class="text-danger"></span>
+
+                </div>
+
+                <!-- Property Details -->
+
+                <div class="section-title mt-3">
+                    <i class="bi bi-door-open me-2"></i>
+                    Property Details
+                </div>
+
+                <div class="mb-4">
+
+                    <label asp-for="NumberOfRooms" class="form-label">
+                        Total Number of Rooms *
+                    </label>
+
+                    <input asp-for="NumberOfRooms"
+                           type="number"
+                           class="form-control"
+                           min="1"
+                           max="10000"
+                           placeholder="Enter total number of rooms" />
+
+                    <span asp-validation-for="NumberOfRooms"
+                          class="text-danger"></span>
+
+                </div>
+
+                <!-- Submit -->
+
+                <div class="form-actions">
+
+                    <button type="submit"
+                            class="btn btn-create w-100">
+
+                        <i class="bi bi-plus-circle me-2"></i>
+                        Register Hotel
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+}
